@@ -11,5 +11,5 @@ Planned:
 For more information see:
 * [How to build from source](https://github.com/libyal/libmsiecf/wiki/Building)
 * [Downloads](https://github.com/libyal/libmsiecf/releases)
-* [Documentation](https://googledrive.com/host/0B3fBvzttpiiSVm1MNkw5cU1mUG8/)
+* [Documentation](https://github.com/libyal/libmsiecf/tree/master/documentation)
 
