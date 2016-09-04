@@ -11,6 +11,7 @@ pymsiecf.get_version()
 ```
 import pymsiecf
 
+
 msiecf_file = pymsiecf.file()
 
 msiecf_file.open("index.dat")
@@ -18,11 +19,12 @@ msiecf_file.open("index.dat")
 msiecf_file.close()
 ```
 
-**Note that the explicit call to close is not required.**
+The explicit call to msiecf_file.close() is not required.
 
 ## Open file using a file-like object
 ```
 import pymsiecf
+
 
 file_object = open("index.dat", "rb")
 
@@ -33,7 +35,7 @@ msiecf_file.open_file_object(file_object)
 msiecf_file.close()
 ```
 
-**Note that the explicit call to close is not required.**
+The explicit call to msiecf_file.close() is not required.
 
 ## Also see
 ```
