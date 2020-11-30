@@ -2,12 +2,10 @@ libmsiecf is a library to access the Microsoft Internet Explorer (MSIE) Cache Fi
 
 Project information:
 
-
 * Status: alpha
 * Licence: LGPLv3+
 
 Planned:
-
 
 * Multi-threading support
 
